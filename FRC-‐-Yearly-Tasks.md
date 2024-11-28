@@ -1,4 +1,4 @@
-# Inspection - Yearly, Boring, but VERY First Tasks
+## Inspection - Yearly, Boring, but VERY First Tasks
 
 A note before moving forward.   This is a living document.   What this means is it’s not perfect and will continue to grow as we learn new things.    Technology changes so rapidly, what worked one time might have changed causing a step or the whole set of instructions to change.    With that in mind, don’t just wipe out instructions since we have various versions of different hardware and software.   Always try to add new instructions for new versions or update instructions if the current instructions don’t work for the version of the hardware.
 
