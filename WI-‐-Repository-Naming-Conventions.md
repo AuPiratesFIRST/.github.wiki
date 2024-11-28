@@ -1,4 +1,3 @@
-# Repository Naming Conventions
 ## Game Repositories
 We're standardizing our game repository naming convention.   We want our repositories to be easily identifiable at a glance.    Ideally we would use the following format:
 
