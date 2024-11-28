@@ -1,4 +1,4 @@
-## Inspection - Yearly, Boring, but VERY First Tasks
+# Inspection - Yearly, Boring, but VERY First Tasks
 
 A note before moving forward.   This is a living document.   What this means is it’s not perfect and will continue to grow as we learn new things.    Technology changes so rapidly, what worked one time might have changed causing a step or the whole set of instructions to change.    With that in mind, don’t just wipe out instructions since we have various versions of different hardware and software.   Always try to add new instructions for new versions or update instructions if the current instructions don’t work for the version of the hardware.
 
@@ -15,7 +15,7 @@ When robotics season starts:
 * Watch Tower
 * Any others we have
 
-## Windows Updates
+# Windows Updates
 **Owners**: Navigation
 
 Start each FRC laptop and if it doesn’t prompt for Windows Update, then do the following:
@@ -24,7 +24,7 @@ Select the Start  button, and then go to Settings  > Update & Security  > Window
 
 Make sure to update Windows before doing any other software updates.   If you do it after, there’s a chance you’ll have to redo the software installs and updates for the newest version of Windows patches.
 
-## Test Boards
+# Test Boards
 **Owners**: Electrical, Navigation
 
 Before updating, things we need or have the hardware connected per the FIRST wiring diagram found here: [https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html).   
@@ -44,7 +44,7 @@ If one is set up, then ask the wiring lead to review the connections to make sur
 
 Most of the hardware updates require or are easier when things are connected and powered by a battery.
 
-## WPILib Software
+# WPILib Software
 Visual Studio Code (VSCode)
 **Owners**: Navigation
 
@@ -52,12 +52,12 @@ Follow the directions on the FIRST WPILib documentation site located here: [http
 
 You can, also, grab the current release from here (https://github.com/wpilibsuite/allwpilib/releases) if the documentation link above isn’t updated for the current year yet.   This does happen, but the directions on the FIRST WPILib documentation page are the same every year.   
 
-## FRC Game Tools
+# FRC Game Tools
 **Owners**: Navigation
 
 Then install FRC Game Tools following these steps: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html 
 
-## VSCode Vendor Library Updates
+# VSCode Vendor Library Updates
 **Owners**: Navigation
 
 Here are the steps for updating vendor libraries for CTRE, REV, and NavX: https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html#installing-libraries.   There are others here, but we, currently, don’t use these other items.   We could though.
@@ -78,8 +78,8 @@ Here is a previous year’s instructions if the ones above aren’t clear
 * The build will be successful as long as there are not actual errors in the code before the library is added or if there is a problem installing the library.   Most of the time if it fails here it’s because there’s pre-existing errors in the code.
 * Repeat these steps for each library that needs to be updated above.
 
-## Update RoboRIOs
-### roboRIO v1
+# Update RoboRIOs
+## roboRIO v1
 **Owners**: Navigation
 
 Directions on how to update a v1 RoboRIO are located here: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html.  Updates are done through a USB 2.0 Type-B (trapezoid-square shape) to USB-A (standard looking USB shape).
@@ -113,7 +113,7 @@ Directions on how to update a v2 roboRIO are located here: https://docs.wpilib.o
 
 There is a USB dongle that allows you to connect the microSD card to the computer for installing the roboRIO v2 image.   I believe the ZIP image file used is in a folder created by the Radio software installed as part of the FRC Game Tools step above.
 
-## Update Radios
+# Update Radios
 **Owners**: Navigation
 
 **IMPORTANT**: These steps seem to work from DHD assuming you use the USB to Ethernet adapter and make sure to disable all network interfaces except the adapter.  Watchtower doesn’t always work.   Not sure about SHELLDON.
@@ -169,7 +169,7 @@ _**NOTE**_: If you get: “bridge configuration failed NPF” or something to th
 * https://www.chiefdelphi.com/t/bridge-configuration-failed-on-om5p-an-radio/147051/5
 * https://www.chiefdelphi.com/t/radio-config-tool-errors/154450/4 
 
-## Update SparkMax Motor Controllers
+# Update SparkMax Motor Controllers
 **Owners**: Navigation
 
 To update the Spark Max motor controllers, do the following:
@@ -195,7 +195,7 @@ Repeat this process for each Spark Max motor controller.
 
 NOTE: The official documentation is usually here: https://docs.revrobotics.com/sparkmax/spark-max-client/getting-started-with-the-spark-max-client/updating-device-firmware
 
-## Update CTRE Motor Controllers
+# Update CTRE Motor Controllers
 **Owners**: Navigation
 
 Download page for CTRE is located here: https://store.ctr-electronics.com/software/
@@ -206,7 +206,7 @@ https://docs.ctre-phoenix.com/en/stable/ch05_PrepWorkstation.html?highlight=crf#
 We should document this process this year.   There might be some documentation from previous years, but I haven’t found it yet.
 
 
-## Update Limelight(s)
+# Update Limelight(s)
 **Owners**: Navigation
 
 Updating Limelight documentation is here: https://docs.limelightvision.io/docs/docs-limelight/getting-started/imaging
@@ -240,7 +240,7 @@ Follow the wiring and calibration directions on the Limelight site
 We also need to make sure the limelight is configured for our team.   See the documentation here: https://docs.limelightvision.io/docs/docs-limelight/getting-started/networking  
 
 
-## Recommended, but Not Required
+# Recommended, but Not Required
 **Owners**: Navigation
 
 There are changes to the software and documentation every year.    Read through the following to be aware of what’s changed and what’s available.   You do not need to memorize these things.   You just want to know that they exist in case you need to look up further details.   If you haven’t read these things completely before then I, HIGHLY, suggest doing that at least once.
