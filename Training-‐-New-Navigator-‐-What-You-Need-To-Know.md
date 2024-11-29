@@ -37,9 +37,9 @@ You can add access modifiers to this.
 #### What Are Variables?
 Variables are like variables in math or like words in a language.   Let’s start with the math example.
 
-`x = 2`
+```x = 2
 
-`2x + 1 = 5`
+2x + 1 = 5```
 
 We’re storing the value 1 in the “x” variable.   When we need to solve the formula, we replace “x” with 2.   So we get:
 
