@@ -37,19 +37,19 @@ You can add access modifiers to this.
 #### What Are Variables?
 Variables are like variables in math or like words in a language.   Let’s start with the math example.
 
-x = 2
+`x = 2`
 
-2x + 1 = 5
+`2x + 1 = 5`
 
 We’re storing the value 1 in the “x” variable.   When we need to solve the formula, we replace “x” with 2.   So we get:
 
-2x + 1 = 5
+`2x + 1 = 5`
 
-(2 * 2) + 1 = 5
+`(2 * 2) + 1 = 5`
 
-4 + 1 = 5
+`4 + 1 = 5`
 
-5 = 5
+`5 = 5`
 
 Language is the same way.    We have words that have certain definitions.    For example, the word “cat” means “a small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws. It is widely kept as a pet or for catching mice, and many breeds have been developed.”   We know that’s what “cat” means, but it’s a placeholder for the definition.
 
@@ -70,14 +70,14 @@ So to go back to our cat example. A cat is a noun. Noun is the data type of cat.
 Noun cat;
 
 There are a lot of data types in Java, but the basic ones you’ll use are:
-int (integer)
-double (float)
-boolean (true/false)
-String
+* int (integer)
+* double (float)
+* boolean (true/false)
+* String
 
 To declare a variable in Java would look like this:
 
-int numberOfPieces;
+`int numberOfPieces;`
 
 What this line says is that numberOfPieces is an integer.   All variables, in Java, require a data type.   Further down we’ll discuss Classes.   Classes are, also, data types.
 
@@ -86,15 +86,15 @@ What this line says is that numberOfPieces is an integer.   All variables, in Ja
 
 Variables can be named anything.   Typically, you want to create a variable name that is meaningful for what it is used for.    We could have code looks like this:
 
-int x = 2;
-String y = “Hello World”
-double z = 1.7823912312
+`int x = 2;`
+`String y = “Hello World”`
+`double z = 1.7823912312`
 
 Instead it would be better to have the following:
 
-int deviceCount = 2;
-String message = “Hello World”;
-double motorRatio = 1.7823912312;
+`int deviceCount = 2;`
+`String message = “Hello World”;`
+`double motorRatio = 1.7823912312;`
 
 As you can see the second set of variable definitions mean a lot more when reading it then the first set.   In the first set, what is “x”?   What is it used for?   
 
@@ -134,36 +134,36 @@ Loops are incredibly useful and are used, just not in a way we code for.   I sti
 
 ### Methods
 A method is a group of code that does common functionality.  A method is similar to loops.   It’s functionality that you want to be consistently repeatable.     So let’s take the multiplication loop.
-A = 5
-B = 4
-Count = 0
-Total = 0
+`A = 5`
+`B = 4`
+`Count = 0`
+`Total = 0`
 
-While ( Count < B ) {
-	Total = Total + A;
-	Count += 1;
-//Does the same thing in both lines of code but += is faster
-}
+`While ( Count < B ) {`
+	`Total = Total + A;`
+	`Count += 1;`
+`//Does the same thing in both lines of code but += is faster`
+`}`
 But in order to do this loop again, you have to change the numbers and run through it again, but if you create a method for this, you can just pass in new numbers and it will multiply again.
 
-method multiplication(A, B) {
-	Count = 0;
-	Total = 0
+`method multiplication(A, B) {`
+	`Count = 0;`
+	`Total = 0`
 
-	While (Count < B) {
-		Total += A;
-		Count += 1;
-	}
-	return Total;
-}
+	`While (Count < B) {`
+		`Total += A;`
+		`Count += 1;`
+	`}`
+	`return Total;`
+`}`
 
-// Run the method with 4 and 5
-Result = multiplication(4, 5);
-print( Result ) // prints 20
+`// Run the method with 4 and 5`
+`Result = multiplication(4, 5);`
+`print( Result ) // prints 20`
 
-// Run the method with 2 and 8
-Result = multiplication(2, 8)
-print( Result ) // prints 16
+`// Run the method with 2 and 8`
+`Result = multiplication(2, 8)`
+`print( Result ) // prints 16`
 
 Using methods allows you to reuse functionality.   This is a simple example, but methods can be more complex than that.    We can have a method that drives the robot forward, turn, and then fires a shot.
 
@@ -174,57 +174,57 @@ Here is a more official definition: https://www.w3schools.com/java/java_methods.
 Classes are an even further way to put more common functionality together for re-use.   A class usually contains all the items related to a thing.  
 Let’s take a look at an animal.    What makes an animal an animal?
 
-Does it have fur?
-Does it make a sound?
-What color is it?
+* Does it have fur?
+* Does it make a sound?
+* What color is it?
 
 If we were to make this a class it might look something like this:
 
-Animal {
-	boolean fur;
-	boolean sound;
-	string color;
+`Animal {`
+	`boolean fur;`
+	`boolean sound;`
+	`string color;`
 
-	method setFur( hasFur ) {
-		fur = hasFur;
-	}
+	`method setFur( hasFur ) {`
+		`fur = hasFur;`
+	`}`
 
-	method getFur() {
-		return fur;
-	}
+	`method getFur() {`
+		`return fur;`
+	`}`
 
-	method setSound( makesSound ) {
-		sound = makesSound;
-	}
+	`method setSound( makesSound ) {`
+		`sound = makesSound;`
+	`}`
 
-	method getSound() {
-		return sound;
-	}
+	`method getSound() {`
+		`return sound;`
+	`}`
 
-	method setColor( whatColor ) {
-		color = whatColor;
-	}
+	`method setColor( whatColor ) {`
+		`color = whatColor;`
+	`}`
 
-	method getColor() {
-		return color;
-	}
-}
+	`method getColor() {`
+		`return color;`
+	`}`
+`}`
 
 So now we’ve defined our Animal class we can define a few different animals
 
-cat = new Animal();
-cat->setFur( true );
-cat->setSound( true );
-cat->setColor( “orange” );
-dog = new Animal();
-dog->setFur( true );
-dog->setSound( true );
-dog->setColor( “light brown” );
+`cat = new Animal();`
+`cat->setFur( true );`
+`cat->setSound( true );`
+`cat->setColor( “orange” );`
+`dog = new Animal();`
+`dog->setFur( true );`
+`dog->setSound( true );`
+`dog->setColor( “light brown” );`
 
-snake = new Animal();
-snake->setFur( false );
-snake->setSound( true );
-snake->setColor( “red” );
+`snake = new Animal();`
+`snake->setFur( false );`
+`snake->setSound( true );`
+`snake->setColor( “red” );`
 
 Using classes that contain functionality and attributes related to our thing, allows for consistency, re-usability.    We will talk about constructors next to make this even more usable.
 
@@ -232,22 +232,22 @@ Using classes that contain functionality and attributes related to our thing, al
 ### Constructors
 Class constructors allow you to make a class even more reusable.    A constructor allows you to set the attributes of a class when the class object is created.    Let’s add the following method to the Animal class we created.
 
-method constructor( hasFur, makesSound, whatColor ) {
-	fur = hasFur;
-	sound = makesSound;
-	color = whatColor;
-}
+`method constructor( hasFur, makesSound, whatColor ) {`
+	`fur = hasFur;`
+	`sound = makesSound;`
+	`color = whatColor;`
+`}`
 
 Without the constructor method we defined a cat like:
 
-cat = new Animal();
-cat->setFur( true );
-cat->setSound( true );
-cat->setColor( ‘orange’ );
+`cat = new Animal();`
+`cat->setFur( true );`
+`cat->setSound( true );`
+`cat->setColor( ‘orange’ );`
 
 With a constructor that changes to:
 
-cat = new Animal( true, true, ‘orange’ );
+`cat = new Animal( true, true, ‘orange’ );`
 
 Technically, the original class has a default constructor that takes no parameters, Animal(), and sometimes that’s useful.   We will be using FTC/FRC java classes where this is the case.  They are actually default configurations of classes that we don’t need to change.   Other times we might change these, it all depends on the situation.
 
@@ -266,9 +266,9 @@ If a single line comment is not enough to explain what the code is doing then yo
 
 Block comments can be expressed with a start character set ( /* ) and an end character set ( */ ) to denote the beginning and end of the comment.   For example:
 
-/*
- * This is a block comment.  
- * I have a lot to say about how this works, but I can’t fit it all on one line.   
- */
+`/*`
+ `* This is a block comment.  `
+ `* I have a lot to say about how this works, but I can’t fit it all on one line.   `
+ `*/`
 
 Comments shouldn’t be used to describe code that’s easy to figure out.   Comments should be used to explain code that doesn’t explain itself and explain what reasoning went into this particular decision.
