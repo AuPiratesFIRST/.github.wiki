@@ -24,6 +24,9 @@
     * Camera Battery Charger
     * Camera Bag
 * Power Strips
+* Cricut
+* Cricut Tools
+* Cricut Materials
 
 # Fabrication
 * Foldable Gold Robot Cart
@@ -39,7 +42,7 @@
 * Game pieces
 * Extra motors
 * Extra motor controllers
-* Extra 
+* Extra bumpers or Extra bumper materials
 
 # Navigation
 * D.H.D. Laptop
