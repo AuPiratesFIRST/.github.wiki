@@ -43,6 +43,12 @@
 * Extra motors
 * Extra motor controllers
 * Extra bumpers or Extra bumper materials
+* Extra PDP
+* Extra RoboRIO
+* Extra Voltage Regulator
+* Extra on/off/enabled light
+* Ethernet hub
+* Radio AC Adapter
 
 # Navigation
 * D.H.D. Laptop
@@ -58,7 +64,7 @@
 * USB-C to USB cable
 * Mini USB-B to USB cable
 * Spare Robot Radio
-
+* USB Hub
 
 # Personal Items
 ## Required Personal Items
