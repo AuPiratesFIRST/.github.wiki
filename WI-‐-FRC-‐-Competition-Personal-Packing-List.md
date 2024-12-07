@@ -1,4 +1,64 @@
-# Required
+# Robot Items
+## Required
+* Robot
+* 6 batteries
+* Battery Cart/Charger
+
+# Business
+* School lunches (?)
+* Tutus
+* Water
+* Snacks
+* Banner
+* Flag
+* First Aid Kit
+* Paper/Notebooks
+* Pens
+* Highlighters
+* Scissors
+* Tape
+* Cape
+* Camera
+    * Camera Batteries (Charged)
+    * Camera Memory Cards
+    * Camera Battery Charger
+    * Camera Bag
+* Power Strips
+
+# Fabrication
+* Foldable Gold Robot Cart
+* Toolboxes
+    * Wrenches
+    * Screwdrivers
+    * Crescent Wrenches
+    * Heat Gun
+    * Glue Gun
+    * Glue Sticks
+    * Zip Ties 
+    * Duct Tape
+* Game pieces
+* Extra motors
+* Extra motor controllers
+* Extra 
+
+# Navigation
+* D.H.D. Laptop
+* D.H.D. Laptop Charger
+* S.H.E.L.L.D.O.N. Laptop
+* S.H.E.L.L.D.O.N. Laptop Charger
+* Drive station
+* 3+ Controllers
+* Ethernet Cable (Long) - Used to tether in the Pit
+* Ethernet Cable (Shorter)
+* USB to Ethernet adapter x2
+* USB-A to USB cable
+* USB-C to USB cable
+* Mini USB-B to USB cable
+* Spare Robot Radio
+
+
+# Personal Items
+## Required Personal Items
 * Robotics shirt for that year (1+ depending on if you got extra)
 * Change of clothes, socks, and undergarments for 4 days (3 nights)
 * Money for dinner at least 2 nights
@@ -12,7 +72,7 @@
 * Comfortable shoes for walking inside and outside
 * Notebook and writing tool or a way to take digital notes with no WiFi
 
-# Optional
+## Optional Personal
 * Earbuds/Headphones
 * Water bottle to refill (HIGHLY RECOMMENDED)
 * String backpack or other light small bag for going back and forth to DECC/Hotel
@@ -30,7 +90,7 @@
 * Card games/board games (NO PERSONAL GAMING DEVICES)
 * Hair binders if you have long hair (REQUIRED IN THE PITS)
 
-# Morning Before Leaving For Competition
+## Morning Before Leaving For Competition
 * Bring your packed items to Room 145
 * Wear any year's robotics shirt on Wednesday
 * We will return late evening on Saturday
